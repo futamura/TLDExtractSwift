@@ -7441,7 +7441,9 @@ hlx.page
 aem.reviews
 adobeio-static.net
 adobeioruntime.net
+getadri.app
 africa.com
+agent37.app
 agental.site
 *.auiusercontent.com
 agilevibes.app
@@ -8378,6 +8380,7 @@ app.amba.host
 cdn.amba.host
 fn.amba.host
 go.amba.host
+onamp.dev
 opentunnel.xyz
 antagonist.cloud
 claude.app
@@ -8437,6 +8440,7 @@ myfritz.link
 myfritz.net
 *.awdev.ca
 *.advisor.ws
+frame.awenusercontent.com
 ecommerce-shop.pl
 b-data.io
 balena-devices.com
@@ -8621,6 +8625,7 @@ codepen.app
 codepen.dev
 csb.app
 preview.csb.app
+codigate.app
 co.nl
 co.no
 *.devinapps.com
@@ -8633,9 +8638,13 @@ ctfcloud.net
 prod.enter.pro
 convex.app
 convex.cloud
+ap-southeast-2.convex.cloud
+ca-central-1.convex.cloud
 eu-west-1.convex.cloud
 us-east-1.convex.cloud
 convex.site
+ap-southeast-2.convex.site
+ca-central-1.convex.site
 eu-west-1.convex.site
 us-east-1.convex.site
 ac.ru
@@ -8655,6 +8664,8 @@ knx-server.net
 static-access.net
 craft.me
 realm.cz
+hosting.agentlab.run
+ctfd.io
 crbts.app
 cfolks.pl
 cyon.link
@@ -8736,8 +8747,11 @@ discordsays.com
 discordsez.com
 jozi.biz
 ccwu.cc
+bot.cd
 cc.cd
+l.cd
 us.ci
+bbroot.com
 de5.net
 dnshome.at
 resolve.bar
@@ -9091,6 +9105,7 @@ twmail.net
 twmail.org
 mymailer.com.tw
 url.tw
+ee.cd
 ipdisk.co.kr
 iptime.org
 at.emf.camp
@@ -9303,10 +9318,13 @@ e2b.app
 framer.ai
 framer.app
 frmr.app
+frmr.build
 framercanvas.com
 framersandbox.com
+frmr.link
 framer.media
 framer.photos
+frmr.run
 framer.website
 framer.wiki
 *.0e.vc
@@ -9324,6 +9342,7 @@ freemyip.com
 freshasite.com
 *.frusky.de
 wien.funkfeuer.at
+thefusebase.app
 fusebase.site
 daemon.asia
 dix.asia
@@ -9546,6 +9565,8 @@ hepforge.org
 onhercules.app
 *.hercules.cloud
 hercules-dev.com
+is.here.io
+here-apps.io
 here.now
 herokuapp.com
 *.compute.herokuapp.com
@@ -9611,6 +9632,7 @@ in-vpn.org
 oninferno.net
 info.cx
 infusion-ai.cloud
+int.yt
 ac.leg.br
 al.leg.br
 am.leg.br
@@ -9783,6 +9805,12 @@ webthings.io
 krellian.net
 co.de
 lambforge.app
+lancert.dev
+smithbox.dev
+apac.smithbox.dev
+aws.smithbox.dev
+azure.smithbox.dev
+eu.smithbox.dev
 shiptoday.app
 shiptoday.build
 laravel.cloud
@@ -9878,6 +9906,7 @@ barsy.support
 barsy.uk
 barsy.co.uk
 barsyonline.co.uk
+lumi.ing
 *.lutrausercontent.com
 luyani.app
 luyani.net
@@ -10031,6 +10060,8 @@ same-preview.com
 csx.cc
 miren.app
 miren.systems
+apps.mistral.run
+cloud.mistral.run
 mydbserver.com
 webspaceconfig.de
 mittwald.info
@@ -10049,6 +10080,7 @@ bmoattachments.org
 net.ru
 org.ru
 pp.ru
+mydoo.page
 my.be
 mythex.app
 hostedpi.com
@@ -10107,6 +10139,7 @@ jp.jp5.object.private.ncpstorage.com
 kr.object.private.ncpstorage.com
 needle.run
 co.site
+neolo.app
 cloud.nospamproxy.com
 o365.cloud.nospamproxy.com
 netlib.re
@@ -10268,7 +10301,6 @@ vpndns.net
 dynserv.org
 now-dns.org
 x443.pw
-ntdll.top
 freeddns.us
 nsupdate.info
 nerdpol.ovh
@@ -10324,6 +10356,7 @@ operaunite.com
 *.oraclegovcloudapps.uk
 tech.orange
 can.re
+var.re
 authgear-staging.com
 authgearapps.com
 outsystemscloud.com
@@ -10568,6 +10601,7 @@ sakura.tv
 *.wd.crm.dev
 *.we.crm.dev
 *.wf.crm.dev
+*.sbox.sh
 sandcats.io
 sanity.run
 sanity.studio
@@ -10655,6 +10689,7 @@ vicp.fun
 yicp.fun
 zicp.fun
 sheezy.games
+shipo.dev
 shipstatic.com
 myshopblocks.com
 myshopify.com
@@ -10705,6 +10740,7 @@ my.at
 my.de
 *.nxa.eu
 nx.gw
+on.spaceapp.dev
 *.apps.grok.bot
 *.pages.grok.bot
 *.cursorusercontent.com
@@ -10896,6 +10932,7 @@ sch.wf
 org.yt
 rs.ba
 bielsko.pl
+unrent.page
 urown.cloud
 dnsupdate.info
 us.org
@@ -10911,6 +10948,9 @@ tmp.now
 vercel.run
 now.sh
 2038.io
+vesence.app
+eu.vesence.app
+us.vesence.app
 vibekit.page
 v-info.info
 visordeploy.com
@@ -10939,6 +10979,7 @@ plesk.page
 cpanel.site
 wpsquared.site
 *.wadl.top
+wwxx.uk
 remotewd.com
 editor-canvas.weweb.app
 editor-canvas-dev.weweb.app
@@ -10969,6 +11010,7 @@ editorx.io
 wixstudio.io
 wix.run
 messwithdns.com
+wolkie.dev
 woltlab-demo.com
 myforum.community
 community-pro.de
@@ -11003,6 +11045,7 @@ c-om.kr
 c-om.us
 official.academy
 yolasite.com
+usercontent.me
 loc.cc
 ynh.fr
 nohost.me
@@ -11023,6 +11066,7 @@ zite.so
 zone.id
 nett.to
 zabc.net
+zz.ac
 zzo.kr
 """
 
