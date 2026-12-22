@@ -7466,6 +7466,7 @@ edgekey.net
 edgekey-staging.net
 edgesuite.net
 edgesuite-staging.net
+onakuru.app
 barsy.ca
 *.compute.estate
 *.alces.network
@@ -8380,6 +8381,7 @@ app.amba.host
 cdn.amba.host
 fn.amba.host
 go.amba.host
+withamp.app
 onamp.dev
 opentunnel.xyz
 antagonist.cloud
@@ -8617,6 +8619,7 @@ cnpy.gdn
 *.otap.co
 co.ca
 co.com
+codara.cloud
 sch.ac
 dev.cv
 store.cv
@@ -8667,6 +8670,7 @@ realm.cz
 hosting.agentlab.run
 ctfd.io
 crbts.app
+cutveysites.com
 cfolks.pl
 cyon.link
 cyon.site
@@ -9753,7 +9757,6 @@ nordeste-idc.saveincloud.net
 j.scaleforce.net
 sdscloud.pl
 unicloud.pl
-mircloud.ru
 enscaled.sg
 jele.site
 jelastic.team
@@ -9818,6 +9821,8 @@ on-forge.com
 on-vapor.com
 *.eth.limo
 *.eth.link
+layerbase.tech
+app.layerbase.tech
 git-repos.de
 lcube-server.de
 svn-repos.de
@@ -9846,7 +9851,9 @@ ip.linodeusercontent.com
 we.bs
 filegear-sg.me
 ggff.net
+liveme.page
 *.user.localcert.dev
+localhost.cc
 localtonet.com
 *.localto.net
 lodz.pl
@@ -9922,6 +9929,7 @@ modelscape.com
 mwcloudnonprod.com
 polyspace.com
 mayfirst.info
+mazeusercontent.co
 mcdir.me
 mcdir.ru
 vps.mcdir.ru
@@ -9931,6 +9939,7 @@ mediatech.dev
 hra.health
 medusajs.app
 medusajs.site
+meetsurge.page
 miniserver.com
 memset.net
 messerli.app
@@ -10332,6 +10341,7 @@ website.one
 simplesite.pl
 123paginaweb.pt
 123minsida.se
+one9x.app
 onid.ca
 is-a-fullstack.dev
 is-cool.dev
@@ -10372,6 +10382,7 @@ pagelemon.dev
 pgfog.com
 gotpantheon.com
 pantheonsite.io
+path.build
 *.paywhirl.com
 *.xmit.co
 xmit.dev
@@ -10396,6 +10407,7 @@ us.platform.sh
 *.tst.site
 playcode.site
 pley.games
+plurabase.app
 cans.page
 onporter.run
 co.bn
@@ -10492,6 +10504,7 @@ repl.run
 resindevice.io
 devices.resinstaging.io
 retool.app
+rigaway.app
 itcouldbewor.se
 aus.basketball
 nz.basketball
@@ -10701,11 +10714,6 @@ com.fo
 wz.io
 wz.org
 mo-siemens.io
-1kapp.com
-appchizi.com
-applinzi.com
-sinaapp.com
-vipsinaapp.com
 siteleaf.net
 skyscribe.site
 sliplane.app
@@ -10783,6 +10791,7 @@ musician.io
 novecore.site
 staticrun.app
 statichost.page
+statikcms.app
 feedback.ac
 forms.ac
 assessments.cx
@@ -10918,6 +10927,7 @@ inc.hk
 ltd.hk
 hk.org
 it.com
+uk.app
 umso.co
 lifedb.host
 uncld.dev
@@ -10933,6 +10943,7 @@ org.yt
 rs.ba
 bielsko.pl
 unrent.page
+tun.unrent.page
 urown.cloud
 dnsupdate.info
 us.org
@@ -10961,7 +10972,6 @@ vivenushop.dev
 voati.host
 voorloper.cloud
 *.vultrobjects.com
-wafflecell.com
 wal.app
 wasmer.app
 sm.run
@@ -10979,6 +10989,7 @@ plesk.page
 cpanel.site
 wpsquared.site
 *.wadl.top
+kk5.uk
 wwxx.uk
 remotewd.com
 editor-canvas.weweb.app
@@ -11035,6 +11046,7 @@ cistron.nl
 demon.nl
 xs4all.space
 xtooldevice.com
+bkk1.xverstorage.com
 *.xver.run
 yandexcloud.net
 storage.yandexcloud.net
@@ -11064,7 +11076,6 @@ virtualserver.io
 enterprisecloud.nu
 zite.so
 zone.id
-nett.to
 zabc.net
 zz.ac
 zzo.kr
